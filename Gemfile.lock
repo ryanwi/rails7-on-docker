@@ -166,7 +166,7 @@ GEM
       timeout
     net-smtp (0.5.1)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.2-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.2-aarch64-linux-musl)
@@ -202,7 +202,7 @@ GEM
       date
       stringio
     public_suffix (6.0.2)
-    puma (6.6.1)
+    puma (7.2.5)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.6)
@@ -377,7 +377,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   pg (~> 1.6)
-  puma (~> 6.5)
+  puma (~> 7.0)
   rack-mini-profiler
   rails (~> 7.2)
   redis (~> 5.3)
